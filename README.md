@@ -1,9 +1,14 @@
 # Lenny-AI-Workstation
-Ubuntu-based local AI workstation using Docker, Open WebUI, LM Studio, local LLMs, and voice pipeline experimentation.
-
-# Lenny-AI-Workstation
 
 Ubuntu-based local AI workstation designed for self-hosted AI operations, voice interaction, automation research, and future local multi-agent development.
+
+## Featured case study: Operation Lenny
+
+[Read the December 2, 2026 migration and recovery case study](docs/case-studies/2026-12-02-operation-lenny.md).
+
+I relocated the workstation into my home lab, verified a 2.5 Gbps negotiated network link, restored selected Docker services, and confirmed local GPU inference. The case study also explains an SSH access-policy investigation and distinguishes completed archive checks from pending restoration tests.
+
+**December 2 status:** Core services restored. Isolated restore testing, additional configuration backups, and further access and AI validation remain open.
 
 ---
 
@@ -40,7 +45,7 @@ This workstation is being developed to:
 
 ---
 
-# Current Status
+# Earlier Setup Milestones
 
 ## Operational
 
@@ -67,8 +72,7 @@ This workstation is being developed to:
 ```text
 docs/           Engineering notes and setup logs
 logs/           System verification and troubleshooting
-scripts/        Automation and startup scripts
-configs/        Configuration files
+JAK/            Assistant documentation and voice scripts
 screenshots/    Visual verification and project images
 ```
 
