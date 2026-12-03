@@ -1,101 +1,78 @@
-# Lenny-AI-Workstation
-Ubuntu-based local AI workstation using Docker, Open WebUI, LM Studio, local LLMs, and voice pipeline experimentation.
+# Lenny AI Workstation
 
-# Lenny-AI-Workstation
+**Linux infrastructure · Local AI · Network troubleshooting**
 
-Ubuntu-based local AI workstation designed for self-hosted AI operations, voice interaction, automation research, and future local multi-agent development.
+A practical engineering record of my Ubuntu development workstation: how I configure it, investigate failures, recover services, and verify results.
 
----
-
-# Project Goals
-
-This workstation is being developed to:
-
-- Run local large language models (LLMs)
-- Support Open WebUI and Dockerized AI services
-- Experiment with voice pipelines and conversational assistants
-- Develop future J.A.K. operational assistant architecture
-- Build repeatable AI infrastructure workflows
-- Maintain engineering-grade documentation and troubleshooting logs
+[Case study](docs/case-studies/2026-12-02-operation-lenny.md) · [Project timeline](docs/operation-lenny-timeline.md) · [Portfolio](https://github.com/CyberSecFale/cybersecurity-portfolio) · [LinkedIn](https://www.linkedin.com/in/bobbyfalero)
 
 ---
 
-# Current Stack
+## Featured project | Operation Lenny
 
-## Hardware
+| Project record | Detail |
+|---|---|
+| Owner | Bobby Falero · FALE Network Solutions |
+| Transition period | **November 24–December 2, 2026 · six workdays** |
+| Recovery milestone | December 2, 2026 |
+| Documentation updated | December 3, 2026 |
+| Recorded times | Central Time · America/Chicago |
+| Status | Core services restored; recovery validation continues |
 
-- AMD Ryzen 9 5950X
-- RTX 4070 Ti SUPER
-- Ubuntu Linux
-- Yeti GX microphone
+Operation Lenny began at my previous workspace and progressed through preparation, shutdown, equipment relocation, home network integration, and service recovery. The December 2 session completed the main home deployment and recovery milestone within that longer transition.
 
-## Software
+**[Read the technical case study →](docs/case-studies/2026-12-02-operation-lenny.md)**  
+**[Follow the dated milestone record →](docs/operation-lenny-timeline.md)**
 
-- Docker
-- Open WebUI
-- LM Studio
-- PipeWire
-- GitHub CLI
-- Local LLM models
+## Verified outcomes
 
----
+| Area | Result | Practical limit |
+|---|---|---|
+| Workstation network | 2.5 Gbps negotiated link | Throughput benchmark pending |
+| Mini PC network | Corrected path; 100 Mbps → 1 Gbps negotiated link | Link capacity, not measured application speed |
+| Docker services | Selected applications restored; local HTTP checks passed | External preview access needs verification |
+| Local AI | 8B and 14B model execution supported by local API and GPU evidence | Complete assistant routing and retrieval checks pending |
+| Access controls | Investigated SSH failure with service checks, packet capture, and policy review | Proposed permission change deferred |
+| Backups | Configuration export and archive readability checked | Independent copy and restore testing pending |
 
-# Current Status
+## Technical environment
 
-## Operational
+| Layer | Components |
+|---|---|
+| Compute | Ryzen 9 5950X · 32 GB RAM · RTX 4070 Ti SUPER 16 GB |
+| Operating systems | Ubuntu workstation; Windows and Linux lab peers |
+| Applications | Docker · Nginx · Open WebUI · LM Studio |
+| Connectivity | Flint 2 router · Ethernet · Tailscale |
+| Administration | OpenSSH · UFW · terminal diagnostics · GitHub |
+| Research | Local models, voice interaction, and assistant workflows |
 
-- Docker installed and operational
-- Open WebUI deployed successfully
-- LM Studio API functioning
-- Local models verified
-- PipeWire audio functioning
-- GitHub integration configured
-- Repository workflow operational
+## Documentation
 
-## In Progress
+| Resource | What it covers |
+|---|---|
+| [Operation Lenny case study](docs/case-studies/2026-12-02-operation-lenny.md) | Problem, investigation, decisions, outcomes, and limits |
+| [Project timeline](docs/operation-lenny-timeline.md) | November 24 start, earlier move milestones, and December 2 session times |
+| [Original workstation setup](docs/Day-1-Setup.md) | Earlier foundation work, retained as project history |
+| [Core stack](docs/core-stack.md) | Earlier stack documentation |
+| [Boot sequence](docs/boot-sequence.md) | Earlier startup notes |
+| [Dated lab notes](docs/daily-logs/) | Prior verification and development records |
+| [JAK voice research](JAK/README.md) | Assistant and voice-pipeline experiments |
+| [System logs](logs/) | Earlier system-verification records |
+| [Screenshots](screenshots/) | Existing visual records |
 
-- Voice pipeline refinement
-- Startup automation
-- Persistent service optimization
-- Multi-agent workflow planning
-- Documentation expansion
+Earlier records describe the configuration at the time they were written. The dated Operation Lenny case study describes the December 2 recovery milestone.
 
----
+## Next engineering steps
 
-# Repository Structure
+- Complete configuration inventories and checksum verification.
+- Make an independent encrypted backup and run an isolated restoration test.
+- Validate assistant routing, knowledge retrieval, and resource allocation.
+- Verify external preview access and measure network throughput.
+- Continue voice-pipeline and startup-automation work as separate milestones.
 
-```text
-docs/           Engineering notes and setup logs
-logs/           System verification and troubleshooting
-scripts/        Automation and startup scripts
-configs/        Configuration files
-screenshots/    Visual verification and project images
-```
+## Documentation standard
 
----
+I distinguish observations from hypotheses and completed checks from pending work. Work dates and recorded times are separate from publication dates. New public documentation omits private network addresses, credentials, client information, and backup contents.
 
-# Documentation Timeline
-
-- Day 1 — Ubuntu workstation foundation
-- Day 2 — Docker + Open WebUI deployment
-- Day 3 — Voice pipeline experimentation
-- Day 4 — GitHub engineering workflow integration
-
----
-
-# Project Philosophy
-
-This repository is being maintained as:
-
-- an engineering journal,
-- a lab notebook,
-- and a real-world AI infrastructure project.
-
-The goal is not only functionality, but disciplined documentation, reproducibility, and operational stability.
-
----
-
-# Author
-
-Bobby Falero  
-CyberSecFale / FALE Network Solutions
+**Bobby Falero** · FALE Network Solutions  
+[GitHub profile](https://github.com/CyberSecFale) · [LinkedIn](https://www.linkedin.com/in/bobbyfalero)
