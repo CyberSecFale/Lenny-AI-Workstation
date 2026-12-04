@@ -52,6 +52,7 @@ Operation Lenny began at my previous workspace and progressed through preparatio
 |---|---|
 | [Operation Lenny case study](docs/case-studies/2026-12-02-operation-lenny.md) | Problem, investigation, decisions, outcomes, and limits |
 | [Project timeline](docs/operation-lenny-timeline.md) | November 24 start, earlier move milestones, and December 2 session times |
+| [Flint 2 network integration](docs/case-studies/2026-12-02-flint2-network-integration.md) | Network-path correction, link evidence, SSH policy diagnosis, and remaining recovery validation |
 | [Original workstation setup](docs/Day-1-Setup.md) | Earlier foundation work, retained as project history |
 | [Core stack](docs/core-stack.md) | Earlier stack documentation |
 | [Boot sequence](docs/boot-sequence.md) | Earlier startup notes |
