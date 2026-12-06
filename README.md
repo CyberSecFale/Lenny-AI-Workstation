@@ -24,6 +24,16 @@ Operation Lenny began at my previous workspace and progressed through preparatio
 **[Read the technical case study →](docs/case-studies/2026-12-02-operation-lenny.md)**  
 **[Follow the dated milestone record →](docs/operation-lenny-timeline.md)**
 
+## Featured design milestone | FNS Private Hybrid AI Ecosystem
+
+**December 6, 2026 · Design and planning**
+
+A proposed private-first, human-governed AI ecosystem built on Operation LENNY. Five specialized agent identities—JAKK, JAK-NEXUS, BOB, MISTER and ROSIE-LZ4—coordinate knowledge, software, business systems and infrastructure under human direction.
+
+[Explore the agent identities](docs/ai-ecosystem/README.md) · [Architecture and governance](docs/ai-ecosystem/architecture.md) · [Implementation roadmap](docs/ai-ecosystem/roadmap.md)
+
+Agent identities and roles are documented; artwork upload, orchestration, cloud integration and acceptance testing remain pending.
+
 ## Verified outcomes
 
 | Area | Result | Practical limit |
