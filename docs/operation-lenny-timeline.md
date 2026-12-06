@@ -47,6 +47,10 @@ These are observed milestones, not a continuous timesheet. Earlier setup, breaks
 | SSH restriction traced to overlay policy | Apply and test a narrow grant only if needed |
 | Existing preview restored locally | Verify external access and intended content revision |
 
+## December 6 | AI ecosystem design milestone
+
+Following the earlier workstation transition, the five-agent FNS Private Hybrid AI Ecosystem was defined: JAKK, JAK-NEXUS, BOB, MISTER and ROSIE-LZ4. The [design record](ai-ecosystem/README.md) documents intended roles, private-first architecture, approval boundaries and implementation milestones. This is a design checkpoint, not an operational deployment; artwork publication and technical validation remain outstanding.
+
 ## Recordkeeping
 
 Future entries should include the work date, time zone, observed milestone, result, and open follow-up. Actual work dates remain separate from documentation and Git commit dates. Raw reports, credentials, network configurations, and private client materials remain outside this public repository.
