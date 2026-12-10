@@ -44,6 +44,12 @@ Sammy, a Samsung Galaxy A16, is the first planned mobile test device for LZ4. Th
 
 Requirements and the proposed architecture are documented. App build, installation, and device tests are pending.
 
+### December 10, 2026 | Live incident response and recovery
+
+Zabbix swap warning and operator-reported latency prompted Linux and Firefox diagnostics. Sequential memory optimization recovered 13.9 GiB of reported used RAM; residual lag led to a confirmed NVIDIA driver/library mismatch. A controlled kernel restart restored matching drivers, container services and normal responsiveness, verified by the operator and independent monitoring. No hardware purchase required.
+
+[Browser resource optimization](https://github.com/CyberSecFale/FALE-Home_Unified_Lab/blob/main/docs/case-studies/2026-12-10-browser-memory-optimization.md) · [NVIDIA remediation and recovery](https://github.com/CyberSecFale/FALE-Home_Unified_Lab/blob/main/docs/case-studies/2026-12-10-nvidia-driver-recovery.md) · [Daily engineering log](https://github.com/CyberSecFale/FALE-Home_Unified_Lab/blob/main/docs/daily-logs/2026-12-10.md)
+
 ## Verified outcomes
 
 | Area | Result | Practical limit |
