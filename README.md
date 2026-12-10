@@ -34,6 +34,16 @@ A proposed private-first, human-governed AI ecosystem built on Operation LENNY. 
 
 Agent identities and roles are documented; artwork upload, orchestration, cloud integration and acceptance testing remain pending.
 
+## Sammy-LZ4 | Mobile AI continuity research
+
+**December 10, 2026 · Beginning stages**
+
+Sammy, a Samsung Galaxy A16, is the first planned mobile test device for LZ4. The experiment will investigate voice interaction, saved conversation context, network recovery, and later handoff between owned devices. Android is the starting platform; iPhone comparison, Agent Stage, and compatible glasses remain in scope for later phases.
+
+**[Explore Sammy-LZ4](docs/sammy-lz4/README.md)** · [Beginning-stages report](docs/sammy-lz4/reports/2026-12-10-beginning-stages.md) · [Report archive](docs/sammy-lz4/reports/README.md)
+
+Requirements and the proposed architecture are documented. App build, installation, and device tests are pending.
+
 ## Verified outcomes
 
 | Area | Result | Practical limit |
@@ -63,6 +73,7 @@ Agent identities and roles are documented; artwork upload, orchestration, cloud 
 | [Operation Lenny case study](docs/case-studies/2026-12-02-operation-lenny.md) | Problem, investigation, decisions, outcomes, and limits |
 | [Project timeline](docs/operation-lenny-timeline.md) | November 24 start, earlier move milestones, and December 2 session times |
 | [Flint 2 network integration](docs/case-studies/2026-12-02-flint2-network-integration.md) | Network-path correction, link evidence, SSH policy diagnosis, and remaining recovery validation |
+| [Sammy-LZ4 reports](docs/sammy-lz4/reports/README.md) | Mobile voice prototype planning, proposed continuity, and future device tests |
 | [Original workstation setup](docs/Day-1-Setup.md) | Earlier foundation work, retained as project history |
 | [Core stack](docs/core-stack.md) | Earlier stack documentation |
 | [Boot sequence](docs/boot-sequence.md) | Earlier startup notes |

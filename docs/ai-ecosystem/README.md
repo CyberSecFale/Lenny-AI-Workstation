@@ -24,6 +24,7 @@ Five character images were selected for this milestone, including the final JAKK
 ## Architecture and implementation
 - [Architecture and governance](architecture.md)
 - [Implementation roadmap](roadmap.md)
+- [Sammy-LZ4 mobile continuity research](../sammy-lz4/README.md) — December 10 planning checkpoint; app build and device tests pending.
 - [Home lab monitoring project](https://github.com/CyberSecFale/FALE-Home_Unified_Lab)
 
 Existing foundation: local AI workstation, Open WebUI and LM Studio experiments, local voice synthesis research and separately documented home lab monitoring.
