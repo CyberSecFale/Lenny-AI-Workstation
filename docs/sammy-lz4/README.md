@@ -2,7 +2,7 @@
 
 **FALE Network Solutions · Mobile AI continuity research**  
 **Started:** December 10, 2026 · **Owner:** Bobby Falero  
-**Current stage:** Requirements and prototype planning. App build, installation, and device tests are pending.
+**Current stage:** Working browser-based mobile AI proof of concept (December 11, 2026). Native app development and automatic handoff remain pending.
 
 Sammy-LZ4 is the Android starting point for LZ4: an assistant experience that can continue between a home workstation and the owner's portable devices without requiring the user to explain the discussion again.
 
@@ -10,7 +10,13 @@ Sammy-LZ4 is the Android starting point for LZ4: an assistant experience that ca
 
 [Read the first report](reports/2026-12-10-beginning-stages.md) · [Browse reports](reports/README.md) · [Report template](reports/TEMPLATE.md)
 
-## Starting setup
+## Latest milestone — Second Shift (December 11, 2026)
+
+**[Read Report 002 — Bringing a Mobile AI Prototype to Life](reports/2026-12-11-second-shift.md)**
+
+SAMMY (Synchronized AI Multimodal Mobility sYstem) now accesses Zabbix and LENNY's local AI through Tailscale over 5G. Two-way voice and mobile-to-desktop shared chat continuity were verified. The implemented browser-based path differs from the original native-app proposal below, retained for historical context. Return synchronization and live audio handoff remain pending.
+
+## Starting setup — original planning baseline
 
 | Component | Role | Evidence or status |
 |---|---|---|
@@ -21,7 +27,7 @@ Sammy-LZ4 is the Android starting point for LZ4: an assistant experience that ca
 | iPhone and other owned devices | Later comparison and continuity tests | Included in the project scope; not implemented |
 | Agent Stage and compatible glasses | Future home and wearable interfaces | Design goals; specific glasses and integration are not selected |
 
-## First prototype
+## First prototype — original proposed native-app path
 
 Build a small Android app with Start Conversation and Stop controls, microphone input, spoken responses, and application-managed conversation checkpoints. A supporting service would manage authentication, API access, and continuity. Its hosting location remains undecided.
 
@@ -47,7 +53,7 @@ Start with an explicit command or app control. Later, automatic handoff may be e
 
 The broader Agent Stage vision remains part of LZ4. This checkpoint selects mobile voice as the first practical continuity experiment. No delivery date is set.
 
-## Report milestones
+## Report milestones — original native-app acceptance plan
 
 | Stage | Required evidence | Status |
 |---|---|---|
