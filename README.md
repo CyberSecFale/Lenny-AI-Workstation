@@ -36,13 +36,13 @@ Agent identities and roles are documented; artwork upload, orchestration, cloud 
 
 ## Sammy-LZ4 | Mobile AI continuity research
 
-**December 10, 2026 · Beginning stages**
+**December 11, 2026 · Second Shift — working proof of concept**
 
-Sammy, a Samsung Galaxy A16, is the first planned mobile test device for LZ4. The experiment will investigate voice interaction, saved conversation context, network recovery, and later handoff between owned devices. Android is the starting platform; iPhone comparison, Agent Stage, and compatible glasses remain in scope for later phases.
+SAMMY–LZ4 (Synchronized AI Multimodal Mobility sYstem) repurposes a Samsung Galaxy A16 as a private mobile monitoring and AI interface. 5G access, local inference, two-way voice and mobile-to-desktop shared conversation history are verified.
 
 **[Explore Sammy-LZ4](docs/sammy-lz4/README.md)** · [Beginning-stages report](docs/sammy-lz4/reports/2026-12-10-beginning-stages.md) · [Report archive](docs/sammy-lz4/reports/README.md)
 
-Requirements and the proposed architecture are documented. App build, installation, and device tests are pending.
+**[Second Shift — Bringing a Mobile AI Prototype to Life](docs/sammy-lz4/reports/2026-12-11-second-shift.md)** · Native app, return synchronization, automatic handoff and production reliability tests remain pending.
 
 ### December 10, 2026 | Live incident response and recovery
 
