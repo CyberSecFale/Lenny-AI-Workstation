@@ -5,8 +5,8 @@ Dated records of the mobile prototype's design, implementation, and tests. Dates
 | Report | Date | Stage | Recorded outcome |
 |---|---|---|---|
 | [001 — Beginning stages](2026-12-10-beginning-stages.md) | December 10, 2026 | Requirements and planning | Sammy selected; initial scope, proposed architecture, and acceptance tests documented |
-
 | [002 — Second Shift: Bringing a Mobile AI Prototype to Life](2026-12-11-second-shift.md) | December 11, 2026 | Working browser-based proof of concept | 5G monitoring, private local AI, two-way voice and mobile-to-desktop chat continuity verified |
+| [003 — Second Shift: SAMMY Monitoring and the FNS NOC Dashboard](2026-12-12-second-shift-noc-dashboard.md) | December 12, 2026 | Monitoring validation and dashboard implementation | Mobile outage/recovery observed; CPU/memory history and desk/TV layouts completed; SAMMY-specific alert email unverified |
 
 ## Adding a report
 

@@ -44,6 +44,12 @@ SAMMY–LZ4 (Synchronized AI Multimodal Mobility sYstem) repurposes a Samsung Ga
 
 **[Second Shift — Bringing a Mobile AI Prototype to Life](docs/sammy-lz4/reports/2026-12-11-second-shift.md)** · Native app, return synchronization, automatic handoff and production reliability tests remain pending.
 
+### December 12, 2026 | Second Shift — Mobile monitoring and NOC dashboards
+
+I validated SAMMY's ICMP outage and automatic recovery and completed desk and LG wall-display dashboards with active problems, CPU/memory readings, and history graphs. Network and additional-endpoint collection and the honeypot remain pending; a SAMMY-specific alert email is not yet verified.
+
+**[Read Report 003 and view the dashboard screenshot](docs/sammy-lz4/reports/2026-12-12-second-shift-noc-dashboard.md)**
+
 ### December 10, 2026 | Live incident response and recovery
 
 Zabbix swap warning and operator-reported latency prompted Linux and Firefox diagnostics. Sequential memory optimization recovered 13.9 GiB of reported used RAM; residual lag led to a confirmed NVIDIA driver/library mismatch. A controlled kernel restart restored matching drivers, container services and normal responsiveness, verified by the operator and independent monitoring. No hardware purchase required.

@@ -2,7 +2,7 @@
 
 **FALE Network Solutions · Mobile AI continuity research**  
 **Started:** December 10, 2026 · **Owner:** Bobby Falero  
-**Current stage:** Working browser-based mobile AI proof of concept (December 11, 2026). Native app development and automatic handoff remain pending.
+**Current stage:** Mobile ICMP monitoring validated and NOC dashboards completed for desk and LG wall displays (December 12, 2026). The browser-based AI proof of concept remains in place; native app development and automatic handoff remain pending.
 
 Sammy-LZ4 is the Android starting point for LZ4: an assistant experience that can continue between a home workstation and the owner's portable devices without requiring the user to explain the discussion again.
 
@@ -10,7 +10,13 @@ Sammy-LZ4 is the Android starting point for LZ4: an assistant experience that ca
 
 [Read the first report](reports/2026-12-10-beginning-stages.md) · [Browse reports](reports/README.md) · [Report template](reports/TEMPLATE.md)
 
-## Latest milestone — Second Shift (December 11, 2026)
+## Latest milestone — Second Shift (December 12, 2026)
+
+**[Read Report 003 — SAMMY Monitoring and the FNS NOC Dashboard](reports/2026-12-12-second-shift-noc-dashboard.md)**
+
+I added agentless mobile reachability, response-time, and packet-loss monitoring, observed a controlled outage and automatic recovery, and completed the NOC layouts for LENNY's curved monitor and the LG wall display. The dashboard includes Active Problems, paired CPU/memory readings, and history graphs for my three computers. SAMMY receives email through my FNS mailbox; SAMMY-specific Zabbix alert delivery remains unverified. Network collection, additional endpoints, and the honeypot remain pending.
+
+## Previous milestone — Second Shift (December 11, 2026)
 
 **[Read Report 002 — Bringing a Mobile AI Prototype to Life](reports/2026-12-11-second-shift.md)**
 
